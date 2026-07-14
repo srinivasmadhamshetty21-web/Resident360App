@@ -1,0 +1,29 @@
+2026-07-14 12:07:01 INFO  base.BaseTest - ========== Starting Driver ==========
+2026-07-14 12:07:01 INFO  base.BaseTest - Device: SM-J260A
+2026-07-14 12:07:01 INFO  base.BaseTest - UDID: 42005fdc079876ed
+2026-07-14 12:07:01 INFO  base.BaseTest - App: com.aptapace.Resident_User
+2026-07-14 12:07:14 INFO  base.BaseTest - ========== Driver Started Successfully ==========
+2026-07-14 12:07:14 INFO  base.BaseTest - Fresh mobile: 9666999988
+2026-07-14 12:07:14 INFO  base.BaseTest - Fresh name: Rahul1784011034511
+2026-07-14 12:07:14 INFO  base.BaseTest - Fresh email: testuser1784011034511@gmail.com
+2026-07-14 12:07:14 INFO  pages.LoginPage - Entering mobile number: 9666999988
+2026-07-14 12:07:22 INFO  pages.LoginPage - Clicking SEND OTP
+2026-07-14 12:07:32 INFO  pages.LoginPage - Clicking NEXT/Verify OTP
+2026-07-14 12:07:34 INFO  pages.LoginPage - Login flow completed for: 9666999988
+2026-07-14 12:07:34 INFO  pages.HomePage - Checking if Home screen is displayed
+2026-07-14 12:07:40 INFO  pages.HomePage - Clicking Add Community Button from Dropdown
+2026-07-14 12:07:48 INFO  pages.HomePage - Clicking Create Community Button
+2026-07-14 12:07:50 INFO  pages.CreateCommunityPage - Entering communiy Type: Villa
+2026-07-14 12:07:50 INFO  pages.CreateCommunityPage - Clicking CoomunityType
+2026-07-14 12:07:53 INFO  pages.CreateCommunityPage - Entering communiy Type: Testing12
+2026-07-14 12:07:53 INFO  pages.CreateCommunityPage - Entering pinCode: 500049
+2026-07-14 12:07:56 INFO  pages.CreateCommunityPage - Entering Community Name: Testing12
+2026-07-14 12:07:58 INFO  pages.CreateCommunityPage - Clicking Create Community Button
+2026-07-14 12:08:00 INFO  pages.CreateCommunityPage - Selecting Area: Hafeezpet
+2026-07-14 12:08:04 INFO  pages.CreateCommunityPage - Entering address: Miyapur
+2026-07-14 12:08:06 INFO  pages.CreateCommunityPage - Entering Community Name: Testing1505
+2026-07-14 12:08:07 INFO  pages.CreateCommunityPage - Click Continue Button
+2026-07-14 12:08:08 INFO  pages.CreateCommunityPage - Click Add Blocks Button
+2026-07-14 12:08:19 INFO  utils.ScreenshotHelper - Screenshot saved: reports/screenshots/tc_Community_002_addCommunityThruDropdown_FAILED_20260714_120818.png
+2026-07-14 12:08:19 INFO  pages.HomePage - Checking if Home screen is displayed
+2026-07-14 12:10:16 INFO  base.BaseTest - ========== Driver Stopped ==========

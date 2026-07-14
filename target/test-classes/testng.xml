@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    testng.xml - Controls which tests run
+    To run: Right click this file in Eclipse → Run As → TestNG Suite
+    To skip a test class: comment it out with < !- - and - - >
+-->
+
+<suite name="Resident 360 - Automation Suite" verbose="1">
+
+    <!-- Auto reporting and screenshots on failure -->
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+
+    <!-- ================================ -->
+    <!-- LOGIN TESTS                      -->
+    <!-- ================================ -->
+    
+    <!-- 
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test> 
+      -->
+    <!-- ================================ -->
+    <!-- Registration TESTS               -->
+    <!-- ================================ -->
+   
+   
+   <!-- 
+    <test name="Registration Tests">
+	   <classes>
+	         <class name="tests.RegistrationTest"/>
+	    </classes>
+	</test>
+	-->
+ 
+ 
+  <test name="Community Tests">
+	   <classes>
+	         <class name="tests.CommunityTests"/>
+	    </classes>
+	</test>
+
+  <!--
+ <test name="Villa Tests">
+	   <classes>
+	         <class name="tests.VillaTests"/>
+	    </classes>
+	</test>
+	 --> 
+<!-- 
+    Add more test classes below as you create them:
+
+    
+    -->
+
+</suite>
